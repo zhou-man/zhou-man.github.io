@@ -10,7 +10,7 @@ Each article page includes bibliographic details and a link to the published art
 - [BP/MoS₂ interfacial thermal conductance](https://zhou-man.github.io/papers/bp-mos2-thermal-conductance/manuscript.md): Submitted author manuscript in Markdown, with equations, tables, figure captions and references. DOI 10.1016/j.surfin.2022.102119.
 - [Borophene with random vacancy defects](https://zhou-man.github.io/papers/borophene-vacancies/manuscript.md): Submitted author manuscript in Markdown, with equations, figure captions and references. DOI 10.1088/1361-651X/ac8173.
 - [Antisite substitution in hexagonal boron nitride](https://zhou-man.github.io/papers/hbn-antisite-phonon-transport/manuscript.md): Full text in Markdown based on the author-formatted copy after proof corrections, with figures linked to the PDF. DOI 10.1063/5.0025402.
-- [Elemental composition encoding for thermal contact resistance](https://zhou-man.github.io/papers/elemental-composition/): Article details, accepted manuscript PDF and published DOI.
+- [Elemental composition encoding for thermal contact resistance](https://zhou-man.github.io/papers/elemental-composition/manuscript.md): Accepted manuscript in Markdown, with equations, tables, figure captions and references. DOI 10.1016/j.ijheatmasstransfer.2026.129890.
 
 ## Research data
 
