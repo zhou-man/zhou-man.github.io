@@ -94,6 +94,8 @@ h1 { font: 400 clamp(3.9rem, 9vw, 7.4rem)/.98 var(--serif); letter-spacing: -.02
 .intro-profiles { margin-top: 1rem; gap: .35rem 1.15rem; }
 .intro-profiles a { color: #e1eee2; font-weight: 600; text-decoration: underline; }
 .intro-profiles a:hover { color: #fff; }
+.intro-contact { margin-top: .75rem; color: var(--light); font-size: .92rem; }
+.intro-contact a { margin-left: .45rem; color: #f3f9f0; overflow-wrap: anywhere; }
 .intro-research { padding-left: 1.75rem; border-left: 1px solid #719689; }
 .intro-research h2 { margin-bottom: .65rem; font: 400 1.8rem/1.15 var(--serif); }
 .intro-research ul { margin: 0; padding: 0; list-style: none; color: #d6e8db; }
