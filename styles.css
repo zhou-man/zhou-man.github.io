@@ -91,8 +91,9 @@ h1 { font: 400 clamp(3.9rem, 9vw, 7.4rem)/.98 var(--serif); letter-spacing: -.02
 .button-primary:hover { color: white; background: #164b3e; }
 .intro .button-primary { color: #182b21; background: #c9e6b9; border-color: #c9e6b9; }
 .intro .button-primary:hover { background: #dcf0d1; }
-.button-light { color: #ecf5ea; border-color: #719689; }
-.button-light:hover { color: #183833; }
+.intro-profiles { margin-top: 1rem; gap: .35rem 1.15rem; }
+.intro-profiles a { color: #e1eee2; font-weight: 600; text-decoration: underline; }
+.intro-profiles a:hover { color: #fff; }
 .intro-research { padding-left: 1.75rem; border-left: 1px solid #719689; }
 .intro-research h2 { margin-bottom: .65rem; font: 400 1.8rem/1.15 var(--serif); }
 .intro-research ul { margin: 0; padding: 0; list-style: none; color: #d6e8db; }
