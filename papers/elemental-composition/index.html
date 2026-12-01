@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An accepted manuscript and abstract for Man Zhou and colleagues' study of elemental composition encoding for thermal contact resistance prediction.">
+  <meta name="theme-color" content="#f7f8f5">
+  <title>Elemental composition encoding with physically guided inductive bias for thermal contact resistance prediction | Man Zhou</title>
+  <link rel="canonical" href="https://zhou-man.github.io/papers/elemental-composition/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <meta name="citation_title" content="Elemental composition encoding with physically guided inductive bias for thermal contact resistance prediction">
+  <meta name="citation_author" content="Man Zhou">
+  <meta name="citation_author" content="Peiyao Guo">
+  <meta name="citation_author" content="Zhuoyan He">
+  <meta name="citation_author" content="Ping Zhang">
+  <meta name="citation_author" content="Lin Tao">
+  <meta name="citation_author" content="Mengjun Chen">
+  <meta name="citation_author" content="Weijie Lin">
+  <meta name="citation_publication_date" content="2027">
+  <meta name="citation_journal_title" content="International Journal of Heat and Mass Transfer">
+  <meta name="citation_volume" content="275">
+  <meta name="citation_firstpage" content="129890">
+  <meta name="citation_doi" content="10.1016/j.ijheatmasstransfer.2026.129890">
+  <meta name="citation_pdf_url" content="https://zhou-man.github.io/papers/elemental-composition/manuscript.pdf">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="/">Man Zhou</a>
+      <nav aria-label="Main navigation">
+        <a href="/#publications">Publications</a>
+        <a href="/#data">Data</a>
+        <a href="https://scholar.google.com/citations?user=z9bl4I8AAAAJ">Google Scholar</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap paper">
+    <a class="breadcrumb" href="/#publications">Publications</a>
+    <p class="venue">International Journal of Heat and Mass Transfer</p>
+    <h1>Elemental composition encoding with physically guided inductive bias for thermal contact resistance prediction</h1>
+    <p class="paper-authors">Man Zhou, Peiyao Guo, Zhuoyan He, Ping Zhang, Lin Tao, Mengjun Chen, Weijie Lin</p>
+    <p class="paper-citation">Volume 275 · Article 129890 · 2027</p>
+    <div class="actions paper-actions">
+      <a class="button button-primary" href="manuscript.pdf">Accepted manuscript (PDF)</a>
+      <a class="button" href="https://doi.org/10.1016/j.ijheatmasstransfer.2026.129890">Published version</a>
+    </div>
+    <section class="paper-section" aria-labelledby="abstract-title">
+      <h2 id="abstract-title">Abstract</h2>
+      <p>Thermal contact resistance (TCR) across heterogeneous material interfaces is a critical bottleneck in high-power-density electronics. Accurate prediction remains challenging because TCR arises from the multi-scale coupling of microscale asperity deformation, mesoscale contact area distribution, and macroscale heat flux conduction. Traditional models simplify this coupled physics, while existing data-driven approaches lack robust material representation and interpretability. Here we introduce an attention-based deep learning framework that encodes material identity through elemental mass fractions, embedding chemical composition into a continuous space whose combinatorial structure enables composition-informed interpolation. The framework embodies physically guided inductive bias at two levels. At the representation level, a learnable projection layer reweights the sparse composition, amplifying alloying elements 81-fold over base elements to produce a task-aligned material embedding, and the elemental encoding substantially outperforms both one-hot and physical-property-fingerprint alternatives on held-out material pairs. At the architecture level, we use the coupled-token and independent-token designs as a controlled experiment: the coupled design receives the architectural prior that TCR is an interface property, while the independent design must discover cross-token relationships from data alone. The independent design converges to the same representational endpoint, but only after investing additional encoder layers in cross-token routing, confirming that the architectural prior is real, recoverable through learning, and its benefit is measurable. Leave-one-material-pair-out validation across all 26 material pairs shows that cross-pair success is governed by compositional neighbourhood, not by architecture choice, supporting composition-informed interpolation rather than unrestricted extrapolation to unseen material systems. Beyond prediction, attention-head ablation reveals causal functional specialisation, and the projection weights and embedding space provide qualitative diagnostics of model behaviour; we do not present them as quantitative confidence guarantees. By coupling physically meaningful representation with architectural design, the framework addresses the gap between data-driven prediction and material selection guidance for thermal interface engineering.</p>
+    </section>
+    <section class="paper-section" aria-labelledby="resources-title">
+      <h2 id="resources-title">Data and citation</h2>
+      <p>The source thermal contact resistance database is available from Zenodo and the TcrDB GitHub repository.</p>
+      <div class="publication-links">
+        <a href="https://doi.org/10.5281/zenodo.22032235">Zenodo</a>
+        <a href="https://github.com/zhou-man/TcrDB">GitHub</a>
+      </div>
+      <p class="citation-text">Zhou, M., Guo, P., He, Z., Zhang, P., Tao, L., Chen, M., &amp; Lin, W. (2027). Elemental composition encoding with physically guided inductive bias for thermal contact resistance prediction. <cite>International Journal of Heat and Mass Transfer</cite>, 275, 129890. <a href="https://doi.org/10.1016/j.ijheatmasstransfer.2026.129890">10.1016/j.ijheatmasstransfer.2026.129890</a></p>
+      <p class="version-note">The accepted manuscript is available under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>.</p>
+    </section>
+  </main>
+  <footer class="site-footer wrap">
+    <span>Man Zhou <span class="footer-separator">·</span> <span lang="zh-Hans">周漫</span></span>
+    <nav aria-label="Research profiles">
+      <a href="https://scholar.google.com/citations?user=z9bl4I8AAAAJ">Google Scholar</a>
+      <a href="https://orcid.org/0000-0003-2108-8622">ORCID</a>
+    </nav>
+  </footer>
+</body>
+</html>
