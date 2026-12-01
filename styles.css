@@ -123,6 +123,16 @@ h1 { font: 400 clamp(3.9rem, 9vw, 7.4rem)/.98 var(--serif); letter-spacing: -.02
 .publication-list h3 a:hover { color: var(--accent); text-decoration: underline; }
 .authors { margin-top: .55rem; color: var(--muted); font-size: .9rem; }
 .authors strong { color: var(--ink); }
+.author-role {
+  display: inline-block;
+  color: var(--accent);
+  font-size: .875rem;
+  font-weight: 600;
+}
+.publication-list-compact > li { padding-block: .95rem; }
+.publication-list-compact h3 { font-size: clamp(1.35rem, 2.6vw, 1.8rem); }
+.paper-authors sup a { text-decoration: none; }
+.paper .version-note { margin-top: .3rem; }
 .summary { margin-top: .4rem; max-width: 49rem; }
 .publication-links { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 1.1rem; row-gap: .35rem; margin-top: .65rem; }
 .publication-links a { font-size: .92rem; font-weight: 600; }
