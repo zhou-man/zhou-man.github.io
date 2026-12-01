@@ -1,0 +1,27 @@
+# Man Zhou
+
+> Academic homepage of Man Zhou (周漫). Research includes thermal transport in materials and interfaces, molecular dynamics, and data-driven prediction of thermal contact resistance.
+
+Each article page includes bibliographic details and a link to the published article. Use the published DOI when citing a paper. Files labeled author manuscript show the version prepared by the authors. Figure links in Markdown lead to pages in the corresponding PDF.
+
+## Publications
+
+- [Publication list](https://zhou-man.github.io/#publications): Selected and other publications, including Man Zhou's author roles.
+- [BP/MoS₂ interfacial thermal conductance](https://zhou-man.github.io/papers/bp-mos2-thermal-conductance/manuscript.md): Submitted author manuscript in Markdown, with equations, tables, figure captions and references. DOI 10.1016/j.surfin.2022.102119.
+- [Borophene with random vacancy defects](https://zhou-man.github.io/papers/borophene-vacancies/manuscript.md): Submitted author manuscript in Markdown, with equations, figure captions and references. DOI 10.1088/1361-651X/ac8173.
+- [Antisite substitution in hexagonal boron nitride](https://zhou-man.github.io/papers/hbn-antisite-phonon-transport/reading-notes.md): Markdown reading notes with links into the revised author manuscript PDF. DOI 10.1063/5.0025402.
+- [Elemental composition encoding for thermal contact resistance](https://zhou-man.github.io/papers/elemental-composition/): Article details, accepted manuscript PDF and published DOI.
+
+## Research data
+
+- [TCR dataset on Zenodo](https://doi.org/10.5281/zenodo.22032235): Archived thermal contact resistance dataset.
+- [TcrDB on GitHub](https://github.com/zhou-man/TcrDB): Dataset repository.
+
+## Author profiles
+
+- [ORCID](https://orcid.org/0000-0003-2108-8622)
+- [Google Scholar](https://scholar.google.com/citations?user=z9bl4I8AAAAJ)
+- [Scopus](https://www.scopus.com/authid/detail.uri?authorId=57212479668)
+- [Web of Science](https://www.webofscience.com/wos/author/record/AAE-3719-2021)
+- [OpenAlex](https://openalex.org/authors/A5029301763)
+- [Semantic Scholar](https://www.semanticscholar.org/author/Man-Zhou/2109169896)
