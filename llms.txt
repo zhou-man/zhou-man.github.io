@@ -12,6 +12,15 @@ Each article page includes bibliographic details and a link to the published art
 - [Antisite substitution in hexagonal boron nitride](https://zhou-man.github.io/papers/hbn-antisite-phonon-transport/manuscript.md): Full text in Markdown based on the author-formatted copy after proof corrections, with figures linked to the PDF. DOI 10.1063/5.0025402.
 - [Elemental composition encoding for thermal contact resistance](https://zhou-man.github.io/papers/elemental-composition/manuscript.md): Accepted manuscript in Markdown, with equations, tables, figure captions and references. DOI 10.1016/j.ijheatmasstransfer.2026.129890.
 
+## Software copyright registrations
+
+- [Deep learning software for contact analysis of rough solid surfaces V1.0](https://zhou-man.github.io/#copyright-2024sr1277609): 基于深度学习的固体粗糙表面接触分析软件 V1.0. Chinese software copyright registration 2024SR1277609, 2024-08-30. Man Zhou is listed 3rd.
+- [XGBoost system for predicting thermal contact resistance V1.0](https://zhou-man.github.io/#copyright-2024sr1190018): 基于XGBoost模型的接触热阻预测系统 V1.0. Chinese software copyright registration 2024SR1190018, 2024-08-15. Man Zhou is listed 3rd.
+- [Multi-algorithm software for training thermal contact resistance prediction models V1.0](https://zhou-man.github.io/#copyright-2024sr1038285): 基于多算法的接触热阻智能预测模型训练软件 V1.0. Chinese software copyright registration 2024SR1038285, 2024-07-22. Man Zhou is listed 3rd.
+- [Backpropagation neural network software for thermal contact resistance analysis V1.0](https://zhou-man.github.io/#copyright-2024sr1037683): 基于BP神经网络的接触热阻分析软件 V1.0. Chinese software copyright registration 2024SR1037683, 2024-07-22. Man Zhou is listed 3rd.
+- [Database query system for solid–solid thermal contact resistance measurements V1.0](https://zhou-man.github.io/#copyright-2024sr0579925): 固-固接触热阻测试数据库查询系统 V1.0. Chinese software copyright registration 2024SR0579925, 2024-04-28. Man Zhou is listed 3rd.
+- [Test interface for the YQ-500 thermal contact resistance instrument V1.0](https://zhou-man.github.io/#copyright-2021sr1099609): YQ-500接触热阻综合测试仪测试界面 V1.0. Chinese software copyright registration 2021SR1099609, 2021. Man Zhou is listed 2nd.
+
 ## Research data
 
 - [TCR dataset on Zenodo](https://doi.org/10.5281/zenodo.22032235): Archived thermal contact resistance dataset.
